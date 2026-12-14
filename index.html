@@ -3,16 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ZERO RECOIL SENSITIVITY — DoverenZms</title>
+    <title>PRO CYBER SENSITIVITY — DoverenZms</title>
     <style>
         :root {
-            --bg: #090805;
-            --card: rgba(24, 21, 14, 0.94);
-            --gold: #f59e0b;
-            --yellow: #fde047;
+            --bg: #080510;
+            --card: rgba(24, 15, 42, 0.94);
+            --purple: #a855f7;
+            --neon: #d8b4fe;
             --green: #10b981;
-            --text: #fefce8;
-            --muted: #a8a29e;
+            --text: #faf5ff;
+            --muted: #a78bfa;
         }
         * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
         body { background-color: var(--bg); color: var(--text); line-height: 1.6; padding: 18px; position: relative; overflow-x: hidden; }
@@ -20,43 +20,43 @@
             position: fixed; inset: -50%; width: 200%; height: 200%;
             pointer-events: none; z-index: 0; display: flex; flex-wrap: wrap;
             justify-content: space-around; align-content: space-around;
-            transform: rotate(-25deg); opacity: 0.14; user-select: none;
+            transform: rotate(-25deg); opacity: 0.15; user-select: none;
         }
         .watermark-bg span {
-            font-size: 25px; font-weight: 900; letter-spacing: 3px;
-            background: linear-gradient(90deg, #f59e0b, #fde047);
+            font-size: 24px; font-weight: 900; letter-spacing: 3px;
+            background: linear-gradient(90deg, #a855f7, #ec4899);
             -webkit-background-clip: text; -webkit-text-fill-color: transparent;
             padding: 36px 46px; white-space: nowrap;
         }
         .container { max-width: 720px; margin: 0 auto; position: relative; z-index: 1; }
         header {
             text-align: center; padding: 34px 20px;
-            background: linear-gradient(145deg, rgba(46, 36, 14, 0.96), rgba(15, 13, 8, 0.96));
-            border: 1px solid #f59e0b; border-radius: 18px; margin-bottom: 20px;
-            box-shadow: 0 10px 35px rgba(245, 158, 11, 0.25);
+            background: linear-gradient(145deg, rgba(46, 16, 85, 0.96), rgba(14, 7, 26, 0.96));
+            border: 1px solid #9333ea; border-radius: 18px; margin-bottom: 20px;
+            box-shadow: 0 10px 35px rgba(168, 85, 247, 0.3);
         }
         .badge {
-            display: inline-block; background: rgba(245, 158, 11, 0.18); color: var(--yellow);
-            border: 1px solid var(--gold); padding: 4px 14px; border-radius: 20px;
+            display: inline-block; background: rgba(168, 85, 247, 0.2); color: var(--neon);
+            border: 1px solid var(--purple); padding: 4px 14px; border-radius: 20px;
             font-size: 12px; font-weight: 800; letter-spacing: 1.5px; margin-bottom: 10px;
         }
-        h1 { font-size: 26px; font-weight: 900; margin-bottom: 6px; }
-        h1 span { color: var(--gold); }
-        header p { color: #d6d3d1; font-size: 14px; }
-        .card { background: var(--card); border: 1px solid #3f3622; border-radius: 16px; padding: 20px; margin-bottom: 18px; backdrop-filter: blur(6px); }
-        .step-num { color: var(--gold); font-weight: 800; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px; }
+        h1 { font-size: 25px; font-weight: 900; margin-bottom: 6px; }
+        h1 span { color: #e879f9; }
+        header p { color: #e9d5ff; font-size: 14px; }
+        .card { background: var(--card); border: 1px solid #3b2266; border-radius: 16px; padding: 20px; margin-bottom: 18px; backdrop-filter: blur(6px); }
+        .step-num { color: #e879f9; font-weight: 800; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px; }
         h2 { font-size: 19px; margin-bottom: 12px; color: #fff; }
-        .ui-mock { background: #12100a; border: 1px solid #4d4128; border-radius: 12px; padding: 14px; margin-top: 10px; }
+        .ui-mock { background: #10091f; border: 1px solid #4c2889; border-radius: 12px; padding: 14px; margin-top: 10px; }
         .ui-mock-title { font-size: 11px; text-transform: uppercase; color: var(--muted); letter-spacing: 1px; margin-bottom: 10px; }
-        .ui-row { display: flex; justify-content: space-between; align-items: center; background: #1c1810; padding: 10px 14px; border-radius: 8px; margin-bottom: 8px; border: 1px solid #332b1b; gap: 10px; }
+        .ui-row { display: flex; justify-content: space-between; align-items: center; background: #1b1033; padding: 10px 14px; border-radius: 8px; margin-bottom: 8px; border: 1px solid #351d63; gap: 10px; }
         .ui-row:last-child { margin-bottom: 0; }
-        .ui-row span { font-size: 14px; font-weight: 600; color: #fefce8; }
+        .ui-row span { font-size: 14px; font-weight: 600; color: #faf5ff; }
         .ui-row small { display: block; font-size: 11px; color: var(--muted); font-weight: 400; }
-        .val-gold { background: rgba(245, 158, 11, 0.18); color: var(--yellow); border: 1px solid var(--gold); padding: 4px 10px; border-radius: 6px; font-size: 12px; font-weight: 800; white-space: nowrap; }
+        .val-purp { background: rgba(168, 85, 247, 0.22); color: #f0abfc; border: 1px solid #c084fc; padding: 4px 10px; border-radius: 6px; font-size: 12px; font-weight: 800; white-space: nowrap; }
         .val-green { background: rgba(16, 185, 129, 0.18); color: var(--green); border: 1px solid var(--green); padding: 4px 10px; border-radius: 6px; font-size: 12px; font-weight: 800; white-space: nowrap; }
-        .bonus { background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(16, 185, 129, 0.4); padding: 14px; border-radius: 12px; font-size: 14px; color: #a7f3d0; margin-top: 12px; }
+        .bonus { background: rgba(168, 85, 247, 0.14); border: 1px solid rgba(192, 132, 252, 0.45); padding: 14px; border-radius: 12px; font-size: 14px; color: #f3e8ff; margin-top: 12px; }
         footer { text-align: center; padding: 20px; color: var(--muted); font-size: 13px; }
-        footer b { color: var(--gold); font-size: 15px; }
+        footer b { color: #e879f9; font-size: 15px; }
     </style>
 </head>
 <body>
@@ -64,84 +64,110 @@
 
 <div class="container">
     <header>
-        <div class="badge">FUNPAY • DoverenZms</div>
-        <h1>ZERO RECOIL: <span>СЕНСА В ТОЧКУ + ПИНГ</span></h1>
-        <p>Лазерный зажим без отдачи (Пальцы + Гироскоп) от <b>DoverenZms</b></p>
+        <div class="badge" id="header-badge">CYBER ACCESS • DoverenZms</div>
+        <h1>CYBER SENS: <span>КАК У E5 / HYZED / PRO</span></h1>
+        <p>Магнитная наводка в голову и лазерный зажим без отдачи от <b>DoverenZms</b></p>
     </header>
 
     <div class="card">
-        <div class="step-num">Схема 01 • Игра пальцами</div>
-        <h2>Чувствительность прицела (ADS)</h2>
+        <div class="step-num">Схема 01 • Игра пальцами (ADS)</div>
+        <h2>Магнитная чувствительность прицела</h2>
         <div class="ui-mock">
-            <div class="ui-mock-title">🎯 Схема: Настройки → Чувствительность прицела</div>
+            <div class="ui-mock-title">👾 Схема: Настройки → Чувствительность прицела</div>
             <div class="ui-row">
-                <div><span>Без прицела (3-е лицо)</span><small>Быстрый разворот в клоуз-файте</small></div>
-                <div class="val-gold">120%</div>
+                <div><span>Без прицела (3-е лицо)</span><small>Резкий флик на 180° в клоуз-файте</small></div>
+                <div class="val-purp">124%</div>
             </div>
             <div class="ui-row">
-                <div><span>Коллиматор / Голограф / Мушка</span><small>Идеальный зажим в голову с M416 / AKM</small></div>
-                <div class="val-gold">58%</div>
+                <div><span>Коллиматор / Голограф / Мушка</span><small>Магнитный зажим в голову (M416 / AKM)</small></div>
+                <div class="val-purp">59%</div>
             </div>
             <div class="ui-row">
-                <div><span>Прицел 2x / Прицел 3x</span><small>Контроль спрея на средней дистанции</small></div>
-                <div class="val-gold">38% / 26%</div>
+                <div><span>Прицел 2x / Прицел 3x</span><small>Контроль спрея без увода ствола</small></div>
+                <div class="val-purp">39% / 27%</div>
             </div>
             <div class="ui-row">
-                <div><span>Прицел 4x / Прицел 6x</span><small>Зажим в одну точку без увода вверх</small></div>
-                <div class="val-gold">20% / 15%</div>
+                <div><span>Прицел 4x / Прицел 6x</span><small>Зажим в одну точку на дальнюю дистанцию</small></div>
+                <div class="val-purp">21% / 15%</div>
             </div>
         </div>
     </div>
 
     <div class="card">
-        <div class="step-num">Схема 02 • PRO-доводка</div>
-        <h2>Чувствительность Гироскопа (Всегда ВКЛ)</h2>
+        <div class="step-num">Схема 02 • Киберспортивный Гироскоп</div>
+        <h2>Точная доводка наклоном (Всегда ВКЛ)</h2>
         <div class="ui-mock">
-            <div class="ui-mock-title">📱 Схема: Настройки → Гироскоп</div>
+            <div class="ui-mock-title">🔮 Схема: Настройки → Гироскоп</div>
             <div class="ui-row">
-                <div><span>Без прицела / Коллиматор</span><small>Мгновенная доводка наклоном телефона</small></div>
-                <div class="val-green">315%</div>
+                <div><span>Без прицела / Коллиматор</span><small>Мгновенная доводка на голову противника</small></div>
+                <div class="val-green">320%</div>
             </div>
             <div class="ui-row">
-                <div><span>Прицел 2x / Прицел 3x</span><small>Плавный трекинг движущейся цели</small></div>
-                <div class="val-green">280% / 245%</div>
+                <div><span>Прицел 2x / Прицел 3x</span><small>Плавное ведение цели в движении</small></div>
+                <div class="val-green">285% / 250%</div>
             </div>
             <div class="ui-row">
-                <div><span>Прицел 4x / Прицел 6x</span><small>Максимальная точность на дальних дистанциях</small></div>
-                <div class="val-green">195% / 120%</div>
+                <div><span>Прицел 4x / Прицел 6x</span><small>Максимальная стабильность спрея</small></div>
+                <div class="val-green">200% / 125%</div>
             </div>
         </div>
     </div>
 
     <div class="card">
-        <div class="step-num">Схема 03 • Регистрация попаданий</div>
-        <h2>Мгновенное снижение пинга без программ</h2>
+        <div class="step-num">Схема 03 • Моментальный урон</div>
+        <h2>Убираем задержку регистрации пуль</h2>
         <div class="ui-mock">
             <div class="ui-mock-title">⚡ Схема: Настройки телефона → Сеть и интернет</div>
             <div class="ui-row">
-                <div><span>Частный DNS-сервер (Private DNS)</span><small>Выбрать «Имя хоста поставщика» и вписать адрес</small></div>
-                <div class="val-gold">dns.google</div>
+                <div><span>Частный DNS-сервер (Private DNS)</span><small>Вписать игровой DNS для минимального пинга</small></div>
+                <div class="val-purp">dns.google</div>
             </div>
             <div class="ui-row">
-                <div><span>Повтор смерти и Основные моменты</span><small>Отключить в настройках игры (убирает микрофризы)</small></div>
+                <div><span>Повтор смерти и Основные моменты</span><small>Отключить в настройках игры (убирает лаги)</small></div>
                 <div class="val-green">Отключить</div>
             </div>
         </div>
-        <div class="bonus">🎁 <b>Бонус за отзыв 5 ⭐:</b> Подтверди заказ на FunPay, оставь отзыв и напиши мне в чат слово <b>«БОНУС»</b> — пришлю настройку графики для максимальных FPS!</div>
+        <div class="bonus">💜 <b>БОНУС ЗА ОТЗЫВ 5 ⭐:</b> Подтверди заказ на FunPay, оставь отзыв и напиши в чат <b>«БОНУС»</b> — выдам раскладку в 4 пальца + буст 90/120 FPS!</div>
     </div>
 
     <footer>
-        Эксклюзивная настройка от магазина <b>DoverenZms</b> (FunPay).<br>
+        Закрытый кибер-пак магазина <b>DoverenZms</b> (FunPay).<br>
         Спасибо за покупку! Не забудь оставить 5 ⭐
     </footer>
 </div>
 
+<div id="lock-screen" style="position:fixed;inset:0;background:#080510;z-index:9999;display:flex;align-items:center;justify-content:center;padding:20px;">
+    <div style="background:#180f2a;border:1px solid #a855f7;border-radius:18px;padding:28px;max-width:400px;width:100%;text-align:center;box-shadow:0 0 45px rgba(168,85,247,0.3);">
+        <div style="font-size:34px;margin-bottom:10px;">🔮</div>
+        <h2 style="color:#fff;margin-bottom:8px;font-size:20px;">ДОСТУП ПО КЛЮЧУ</h2>
+        <p style="color:#c4b5fd;font-size:14px;margin-bottom:18px;">Введите ваш персональный ключ из автовыдачи <b>DoverenZms</b> на FunPay:</p>
+        <input id="key-input" type="text" placeholder="Например: SENS-4821" style="width:100%;padding:12px;border-radius:10px;border:1px solid #6b21a8;background:#080510;color:#fff;font-size:16px;text-align:center;margin-bottom:12px;text-transform:uppercase;">
+        <button onclick="checkKey()" style="width:100%;padding:12px;border-radius:10px;border:none;background:linear-gradient(90deg,#9333ea,#c084fc);color:#fff;font-weight:900;font-size:15px;cursor:pointer;">ОТКРЫТЬ СЕНСУ 💜</button>
+        <p id="err-msg" style="color:#f43f5e;font-size:13px;margin-top:10px;display:none;">❌ Неверный ключ! Скопируйте ключ из чата FunPay.</p>
+    </div>
+</div>
+
 <script>
     const wm = document.getElementById('wm');
-    for (let i = 0; i < 60; i++) {
-        const span = document.createElement('span');
-        span.textContent = 'FUNPAY • DoverenZms';
-        wm.appendChild(span);
+    function fillWm(keyText) {
+        wm.innerHTML = '';
+        for (let i = 0; i < 60; i++) {
+            const span = document.createElement('span');
+            span.textContent = keyText ? `DoverenZms • ${keyText}` : 'FUNPAY • DoverenZms';
+            wm.appendChild(span);
+        }
+    }
+    fillWm('');
+
+    function checkKey() {
+        const val = document.getElementById('key-input').value.trim().toUpperCase();
+        if (/^SENS-\d{4}$/.test(val)) {
+            document.getElementById('lock-screen').style.display = 'none';
+            document.getElementById('header-badge').textContent = `КЛЮЧ: ${val} • DoverenZms`;
+            fillWm(val);
+        } else {
+            document.getElementById('err-msg').style.display = 'block';
+        }
     }
 </script>
 </body>
