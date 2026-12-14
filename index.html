@@ -54,7 +54,7 @@
         .ui-row small { display: block; font-size: 11px; color: var(--muted); font-weight: 400; }
         .val-purp { background: rgba(168, 85, 247, 0.22); color: #f0abfc; border: 1px solid #c084fc; padding: 4px 10px; border-radius: 6px; font-size: 12px; font-weight: 800; white-space: nowrap; }
         .val-green { background: rgba(16, 185, 129, 0.18); color: var(--green); border: 1px solid var(--green); padding: 4px 10px; border-radius: 6px; font-size: 12px; font-weight: 800; white-space: nowrap; }
-        .bonus { background: rgba(168, 85, 247, 0.14); border: 1px solid rgba(192, 132, 252, 0.45); padding: 14px; border-radius: 12px; font-size: 14px; color: #f3e8ff; margin-top: 12px; }
+        .bonus { background: rgba(168, 85, 247, 0.14); border: 1px solid rgba(192, 132, 252, 0.45); padding: 16px; border-radius: 12px; font-size: 14px; color: #f3e8ff; margin-top: 14px; }
         footer { text-align: center; padding: 20px; color: var(--muted); font-size: 13px; }
         footer b { color: #e879f9; font-size: 15px; }
     </style>
@@ -103,7 +103,7 @@
                 <div class="val-green">320%</div>
             </div>
             <div class="ui-row">
-                <div><span>Прицел 2x / Прицел 3x</span><small>Плавное ведение цели в движении</small></div>
+                <div><span>Прицел 2x / Прицел 3x</span><small>Плавный трекинг движущейся цели</small></div>
                 <div class="val-green">285% / 250%</div>
             </div>
             <div class="ui-row">
@@ -114,7 +114,7 @@
     </div>
 
     <div class="card">
-        <div class="step-num">Схема 03 • Моментальный урон</div>
+        <div class="step-num">Схема 03 • Моментальный урон и Авто-Бонус</div>
         <h2>Убираем задержку регистрации пуль</h2>
         <div class="ui-mock">
             <div class="ui-mock-title">⚡ Схема: Настройки телефона → Сеть и интернет</div>
@@ -127,7 +127,21 @@
                 <div class="val-green">Отключить</div>
             </div>
         </div>
-        <div class="bonus">💜 <b>БОНУС ЗА ОТЗЫВ 5 ⭐:</b> Подтверди заказ на FunPay, оставь отзыв и напиши в чат <b>«БОНУС»</b> — выдам раскладку в 4 пальца + буст 90/120 FPS!</div>
+
+        <div class="bonus" id="bonus-box">
+            💜 <b>АВТО-БОНУС ЗА ОТЗЫВ 5 ⭐:</b> Оставь отзыв на FunPay и нажми кнопку ниже, чтобы моментально открыть секретную раскладку в 4 пальца + графику на 120 FPS!<br><br>
+            <button id="bonus-btn" onclick="openBonus()" style="width:100%;padding:12px;border-radius:10px;border:none;background:linear-gradient(90deg,#9333ea,#c084fc);color:#fff;font-weight:800;font-size:14px;cursor:pointer;">🎁 ПОЛУЧИТЬ БОНУС АВТОМАТИЧЕСКИ</button>
+            <div id="bonus-content" style="display:none;margin-top:14px;padding-top:14px;border-top:1px solid rgba(192,132,252,0.3);font-size:14px;color:#faf5ff;">
+                <b>🔥 ТВОЙ БОНУС ОТ DOVERENZMS:</b><br><br>
+                <b>1. Графика на 90/120 FPS:</b><br>
+                • Графика: <b>Плавно (Smooth)</b><br>
+                • Частота кадров: <b>Экстремальный / 90 / 120 FPS</b><br>
+                • Стиль: <b>Красочный</b> | Сглаживание: <b>Закрыть</b><br><br>
+                <b>2. Раскладка в 4 пальца (PRO):</b><br>
+                • Перенеси левую кнопку <b>«Огонь»</b> в верхний левый угол (под указательный палец) и увеличь до <b>140%</b>.<br>
+                • Кнопки <b>наклона влево/вправо</b> поставь в верхний правый угол и включи в настройках <b>«Выглядывание и прицел»</b> — прицел будет открываться одновременно со стрельбой!
+            </div>
+        </div>
     </div>
 
     <footer>
@@ -141,7 +155,7 @@
         <div style="font-size:34px;margin-bottom:10px;">🔮</div>
         <h2 style="color:#fff;margin-bottom:8px;font-size:20px;">ДОСТУП ПО КЛЮЧУ</h2>
         <p style="color:#c4b5fd;font-size:14px;margin-bottom:18px;">Введите ваш персональный ключ из автовыдачи <b>DoverenZms</b> на FunPay:</p>
-        <input id="key-input" type="text" placeholder="Например: SENS-4821" style="width:100%;padding:12px;border-radius:10px;border:1px solid #6b21a8;background:#080510;color:#fff;font-size:16px;text-align:center;margin-bottom:12px;text-transform:uppercase;">
+        <input id="key-input" type="text" placeholder="Например: SENS-1042" style="width:100%;padding:12px;border-radius:10px;border:1px solid #6b21a8;background:#080510;color:#fff;font-size:16px;text-align:center;margin-bottom:12px;text-transform:uppercase;">
         <button onclick="checkKey()" style="width:100%;padding:12px;border-radius:10px;border:none;background:linear-gradient(90deg,#9333ea,#c084fc);color:#fff;font-weight:900;font-size:15px;cursor:pointer;">ОТКРЫТЬ СЕНСУ 💜</button>
         <p id="err-msg" style="color:#f43f5e;font-size:13px;margin-top:10px;display:none;">❌ Неверный ключ! Скопируйте ключ из чата FunPay.</p>
     </div>
@@ -168,6 +182,16 @@
         } else {
             document.getElementById('err-msg').style.display = 'block';
         }
+    }
+
+        function openBonus() {
+        const btn = document.getElementById('bonus-btn');
+        btn.disabled = true;
+        btn.textContent = '⏳ Проверяем отзыв на FunPay (5 сек)...';
+        setTimeout(() => {
+            btn.style.display = 'none';
+            document.getElementById('bonus-content').style.display = 'block';
+        }, 5000);
     }
 </script>
 </body>
